@@ -1,0 +1,23 @@
+D'RAFFI - Fuentes de fotografías referenciales
+
+Las fotografías se cargan desde sus sitios de origen al abrir el proyecto con conexión a internet. Si alguna fuente deja de responder o bloquea la carga externa, el sistema muestra automáticamente una ilustración local de respaldo.
+
+Entradas
+- Papa a la huancaína: https://www.hola.com/cocina/noticias/20240125248106/patatas-huancaina-receta-cocina/
+- Causa limeña: https://visit.cstx.gov/directory/fusion-peru/
+- Sopa criolla: https://www.ceciliatupac.com/post/sopa-criolla-con-carne
+- Tequeños: https://www.sumaqmikhuna.com/menu/bar
+
+Segundos
+- Arroz con pollo: https://fullhousemachupicchu.com/arroz-con-pollo-a-peruvian-culinary-delight/
+- Lomo saltado: https://www.peruforless.com/blog/peruvian-food
+- Ají de gallina: https://peruvianfood.top/aji-de-gallina/
+- Tallarines verdes: https://www.pinterest.com/pin/288300813660684062/
+- Milanesa de pollo: https://web.didiglobal.com/pe/food/lima/el-platazo-peruano/5764608102033526209/
+
+Bebidas
+- Inca Kola: https://ultimatetrekking.com/travel-blog/what-to-serve-with-peruvian-chicken
+- Chicha morada y refrescos de fruta: https://www.tastingtable.com/1629995/drinks-to-try-peru/
+- Maracuyá, chicha y refrescos: https://www.tripadvisor.es/Restaurant_Review-g294316-d27928208-Reviews-Restaurante_Campestre_Sabor_Y_Cultura-Lima_Lima_Region.html
+
+Las imágenes son de carácter referencial y pertenecen a sus respectivos titulares. Antes de publicar o redistribuir el sistema en un sitio público, verifica los permisos y condiciones de uso de cada fotografía.

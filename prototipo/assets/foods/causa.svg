@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs>
+ <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f5efe3"/><stop offset="1" stop-color="#e7deca"/></linearGradient>
+ <radialGradient id="plate"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#e9e5dc"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="640" height="360" rx="22" fill="url(#bg)"/>
+<circle cx="320" cy="181" r="142" fill="#b5a27e" opacity=".16" filter="url(#shadow)"/>
+<circle cx="320" cy="174" r="142" fill="url(#plate)" stroke="#d6d0c4" stroke-width="5"/>
+<circle cx="320" cy="174" r="119" fill="#fffdf7" stroke="#ebe5d9" stroke-width="3"/>
+<ellipse cx="320" cy="191" rx="93" ry="73" fill="#E7BD54"/>
+<path d="M238 178 Q320 135 402 178 L389 220 Q320 258 251 220Z" fill="#F0D16D" stroke="#D4A94C" stroke-width="4"/>
+<path d="M247 179 Q320 145 393 179" fill="none" stroke="#FFF0B6" stroke-width="9" stroke-linecap="round"/>
+<ellipse cx="320" cy="160" rx="40" ry="24" fill="#F8E6A4"/><circle cx="306" cy="154" r="8" fill="#6D914B"/><circle cx="335" cy="167" r="8" fill="#6D914B"/>
+<path d="M280 222 Q320 239 361 221" fill="none" stroke="#C98E42" stroke-width="5" stroke-linecap="round"/><text x="34" y="44" fill="#927B55" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">D'RAFFI · ENTRADA</text>
+<text x="34" y="326" fill="#39483D" font-family="Georgia,serif" font-size="20" font-weight="700">CAUSA LIMEÑA</text>
+<path d="M545 38 l8 15 17 3 -12 11 3 17 -16 -8 -15 8 3 -17 -12 -11 17 -3Z" fill="#C5A66C" opacity=".45"/>
+</svg>

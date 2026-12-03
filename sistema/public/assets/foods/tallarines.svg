@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs>
+ <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f5efe3"/><stop offset="1" stop-color="#e7deca"/></linearGradient>
+ <radialGradient id="plate"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#e9e5dc"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="640" height="360" rx="22" fill="url(#bg)"/>
+<circle cx="320" cy="181" r="142" fill="#b5a27e" opacity=".16" filter="url(#shadow)"/>
+<circle cx="320" cy="174" r="142" fill="url(#plate)" stroke="#d6d0c4" stroke-width="5"/>
+<circle cx="320" cy="174" r="119" fill="#fffdf7" stroke="#ebe5d9" stroke-width="3"/>
+<g fill="none" stroke="#5E8848" stroke-width="12" stroke-linecap="round"><path d="M239 169 Q279 116 318 170 T397 166"/><path d="M239 190 Q280 143 321 190 T398 188"/><path d="M247 210 Q285 167 327 211 T390 210"/><path d="M259 229 Q295 192 333 229 T380 229"/></g>
+<path d="M316 140 Q363 121 384 153 Q400 178 373 198 Q345 205 329 181Z" fill="#A65E39" stroke="#81442D" stroke-width="4"/>
+<g fill="#D5AE61"><circle cx="270" cy="145" r="5"/><circle cx="355" cy="232" r="5"/><circle cx="396" cy="203" r="5"/></g><text x="34" y="44" fill="#927B55" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">D'RAFFI · SEGUNDO</text>
+<text x="34" y="326" fill="#39483D" font-family="Georgia,serif" font-size="20" font-weight="700">TALLARINES VERDES</text>
+<path d="M545 38 l8 15 17 3 -12 11 3 17 -16 -8 -15 8 3 -17 -12 -11 17 -3Z" fill="#C5A66C" opacity=".45"/>
+</svg>

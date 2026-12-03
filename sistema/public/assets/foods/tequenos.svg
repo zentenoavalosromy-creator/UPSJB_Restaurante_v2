@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs>
+ <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f5efe3"/><stop offset="1" stop-color="#e7deca"/></linearGradient>
+ <radialGradient id="plate"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#e9e5dc"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="640" height="360" rx="22" fill="url(#bg)"/>
+<circle cx="320" cy="181" r="142" fill="#b5a27e" opacity=".16" filter="url(#shadow)"/>
+<circle cx="320" cy="174" r="142" fill="url(#plate)" stroke="#d6d0c4" stroke-width="5"/>
+<circle cx="320" cy="174" r="119" fill="#fffdf7" stroke="#ebe5d9" stroke-width="3"/>
+<g transform="rotate(-17 320 180)"><rect x="245" y="139" width="155" height="31" rx="15" fill="#D99A45" stroke="#B97932" stroke-width="4"/><path d="M254 153 L389 153" stroke="#F7D28B" stroke-width="5" stroke-linecap="round"/><rect x="250" y="184" width="155" height="31" rx="15" fill="#E0A54F" stroke="#B97932" stroke-width="4"/><path d="M260 198 L394 198" stroke="#F6D28A" stroke-width="5" stroke-linecap="round"/><rect x="265" y="229" width="133" height="27" rx="13" fill="#D48E3C" stroke="#B97932" stroke-width="4"/></g>
+<ellipse cx="384" cy="126" rx="29" ry="19" fill="#A94E35"/><ellipse cx="384" cy="126" rx="20" ry="11" fill="#D66C4D"/>
+<path d="M232 122 Q255 111 269 126" fill="none" stroke="#77954E" stroke-width="7" stroke-linecap="round"/><text x="34" y="44" fill="#927B55" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">D'RAFFI · ENTRADA</text>
+<text x="34" y="326" fill="#39483D" font-family="Georgia,serif" font-size="20" font-weight="700">TEQUEÑOS</text>
+<path d="M545 38 l8 15 17 3 -12 11 3 17 -16 -8 -15 8 3 -17 -12 -11 17 -3Z" fill="#C5A66C" opacity=".45"/>
+</svg>

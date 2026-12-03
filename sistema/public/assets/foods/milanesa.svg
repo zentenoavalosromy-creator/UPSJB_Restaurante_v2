@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs>
+ <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f5efe3"/><stop offset="1" stop-color="#e7deca"/></linearGradient>
+ <radialGradient id="plate"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#e9e5dc"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="640" height="360" rx="22" fill="url(#bg)"/>
+<circle cx="320" cy="181" r="142" fill="#b5a27e" opacity=".16" filter="url(#shadow)"/>
+<circle cx="320" cy="174" r="142" fill="url(#plate)" stroke="#d6d0c4" stroke-width="5"/>
+<circle cx="320" cy="174" r="119" fill="#fffdf7" stroke="#ebe5d9" stroke-width="3"/>
+<path d="M248 159 Q264 123 310 137 Q351 119 382 151 Q416 187 380 221 Q350 251 302 228 Q251 245 231 204 Q220 177 248 159Z" fill="#C98A43" stroke="#9D622F" stroke-width="5"/>
+<g fill="#E7B66C"><circle cx="272" cy="167" r="8"/><circle cx="318" cy="151" r="7"/><circle cx="359" cy="177" r="8"/><circle cx="291" cy="205" r="7"/><circle cx="350" cy="216" r="7"/></g>
+<g fill="#E3B65F"><rect x="249" y="225" width="60" height="11" rx="5" transform="rotate(-12 249 225)"/><rect x="286" y="242" width="62" height="11" rx="5"/><rect x="327" y="229" width="54" height="11" rx="5" transform="rotate(12 327 229)"/></g>
+<g fill="#72934D"><circle cx="392" cy="137" r="9"/><circle cx="381" cy="150" r="7"/></g><text x="34" y="44" fill="#927B55" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">D'RAFFI · SEGUNDO</text>
+<text x="34" y="326" fill="#39483D" font-family="Georgia,serif" font-size="20" font-weight="700">MILANESA DE POLLO</text>
+<path d="M545 38 l8 15 17 3 -12 11 3 17 -16 -8 -15 8 3 -17 -12 -11 17 -3Z" fill="#C5A66C" opacity=".45"/>
+</svg>
