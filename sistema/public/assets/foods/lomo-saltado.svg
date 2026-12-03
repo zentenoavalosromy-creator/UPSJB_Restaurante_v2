@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs>
+ <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f5efe3"/><stop offset="1" stop-color="#e7deca"/></linearGradient>
+ <radialGradient id="plate"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#e9e5dc"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="640" height="360" rx="22" fill="url(#bg)"/>
+<circle cx="320" cy="181" r="142" fill="#b5a27e" opacity=".16" filter="url(#shadow)"/>
+<circle cx="320" cy="174" r="142" fill="url(#plate)" stroke="#d6d0c4" stroke-width="5"/>
+<circle cx="320" cy="174" r="119" fill="#fffdf7" stroke="#ebe5d9" stroke-width="3"/>
+<g fill="#A95434" stroke="#7F3F2D" stroke-width="3"><rect x="250" y="140" width="83" height="30" rx="12" transform="rotate(14 250 140)"/><rect x="316" y="157" width="82" height="30" rx="12" transform="rotate(-12 316 157)"/><rect x="264" y="190" width="92" height="30" rx="12" transform="rotate(-7 264 190)"/><rect x="334" y="208" width="63" height="27" rx="11" transform="rotate(13 334 208)"/></g>
+<g fill="#E2AC55"><rect x="240" y="229" width="58" height="12" rx="5" transform="rotate(-18 240 229)"/><rect x="270" y="245" width="64" height="12" rx="5" transform="rotate(-8 270 245)"/><rect x="298" y="230" width="60" height="12" rx="5" transform="rotate(14 298 230)"/></g>
+<g fill="#6A8B48"><circle cx="370" cy="132" r="13"/><circle cx="394" cy="190" r="11"/></g>
+<path d="M246 164 Q280 125 317 154" fill="none" stroke="#E2AA61" stroke-width="7" stroke-linecap="round"/><text x="34" y="44" fill="#927B55" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">D'RAFFI · SEGUNDO</text>
+<text x="34" y="326" fill="#39483D" font-family="Georgia,serif" font-size="20" font-weight="700">LOMO SALTADO</text>
+<path d="M545 38 l8 15 17 3 -12 11 3 17 -16 -8 -15 8 3 -17 -12 -11 17 -3Z" fill="#C5A66C" opacity=".45"/>
+</svg>

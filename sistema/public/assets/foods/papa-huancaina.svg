@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs>
+ <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f5efe3"/><stop offset="1" stop-color="#e7deca"/></linearGradient>
+ <radialGradient id="plate"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#e9e5dc"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="640" height="360" rx="22" fill="url(#bg)"/>
+<circle cx="320" cy="181" r="142" fill="#b5a27e" opacity=".16" filter="url(#shadow)"/>
+<circle cx="320" cy="174" r="142" fill="url(#plate)" stroke="#d6d0c4" stroke-width="5"/>
+<circle cx="320" cy="174" r="119" fill="#fffdf7" stroke="#ebe5d9" stroke-width="3"/>
+<ellipse cx="320" cy="190" rx="93" ry="70" fill="#EBCF78"/>
+<g fill="#F5DFA0" stroke="#D5B969" stroke-width="3"><ellipse cx="267" cy="165" rx="33" ry="23"/><ellipse cx="320" cy="148" rx="34" ry="23"/><ellipse cx="371" cy="168" rx="34" ry="23"/><ellipse cx="292" cy="215" rx="35" ry="24"/><ellipse cx="348" cy="218" rx="34" ry="23"/></g>
+<path d="M232 190 Q320 105 407 190 Q370 258 274 245Z" fill="#E6C45F" opacity=".35"/>
+<g fill="#53733F"><ellipse cx="285" cy="152" rx="9" ry="6"/><ellipse cx="355" cy="186" rx="10" ry="7"/><ellipse cx="313" cy="224" rx="9" ry="6"/></g>
+<path d="M247 132 Q268 119 290 129" stroke="#70934F" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="374" cy="135" r="12" fill="#D7B64D"/><text x="34" y="44" fill="#927B55" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">D'RAFFI · ENTRADA</text>
+<text x="34" y="326" fill="#39483D" font-family="Georgia,serif" font-size="20" font-weight="700">PAPA A LA HUANCAÍNA</text>
+<path d="M545 38 l8 15 17 3 -12 11 3 17 -16 -8 -15 8 3 -17 -12 -11 17 -3Z" fill="#C5A66C" opacity=".45"/>
+</svg>
