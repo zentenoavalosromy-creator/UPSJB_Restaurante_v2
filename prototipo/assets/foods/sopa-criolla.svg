@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs>
+ <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f5efe3"/><stop offset="1" stop-color="#e7deca"/></linearGradient>
+ <radialGradient id="plate"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#e9e5dc"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="640" height="360" rx="22" fill="url(#bg)"/>
+<circle cx="320" cy="181" r="142" fill="#b5a27e" opacity=".16" filter="url(#shadow)"/>
+<circle cx="320" cy="174" r="142" fill="url(#plate)" stroke="#d6d0c4" stroke-width="5"/>
+<circle cx="320" cy="174" r="119" fill="#fffdf7" stroke="#ebe5d9" stroke-width="3"/>
+<ellipse cx="320" cy="190" rx="100" ry="79" fill="#C96E36"/><ellipse cx="320" cy="180" rx="90" ry="67" fill="#E99D4F" stroke="#B95D2D" stroke-width="5"/>
+<path d="M251 174 Q280 134 310 174 T370 169 T397 183" fill="none" stroke="#F6D18B" stroke-width="9" stroke-linecap="round"/>
+<g fill="#F5D99B"><rect x="275" y="161" width="15" height="12" rx="3" transform="rotate(22 275 161)"/><rect x="344" y="195" width="18" height="12" rx="3" transform="rotate(-17 344 195)"/><rect x="314" y="213" width="15" height="12" rx="3"/></g>
+<g fill="#688A4A"><circle cx="290" cy="202" r="7"/><circle cx="361" cy="160" r="7"/><circle cx="327" cy="148" r="6"/></g>
+<path d="M265 242 Q320 263 376 242" fill="none" stroke="#B45A2D" stroke-width="8" stroke-linecap="round"/><text x="34" y="44" fill="#927B55" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">D'RAFFI · ENTRADA</text>
+<text x="34" y="326" fill="#39483D" font-family="Georgia,serif" font-size="20" font-weight="700">SOPA CRIOLLA</text>
+<path d="M545 38 l8 15 17 3 -12 11 3 17 -16 -8 -15 8 3 -17 -12 -11 17 -3Z" fill="#C5A66C" opacity=".45"/>
+</svg>

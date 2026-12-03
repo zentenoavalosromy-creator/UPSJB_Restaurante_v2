@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs>
+ <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f5efe3"/><stop offset="1" stop-color="#e7deca"/></linearGradient>
+ <radialGradient id="plate"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#e9e5dc"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="640" height="360" rx="22" fill="url(#bg)"/>
+<circle cx="320" cy="181" r="142" fill="#b5a27e" opacity=".16" filter="url(#shadow)"/>
+<circle cx="320" cy="174" r="142" fill="url(#plate)" stroke="#d6d0c4" stroke-width="5"/>
+<circle cx="320" cy="174" r="119" fill="#fffdf7" stroke="#ebe5d9" stroke-width="3"/>
+<ellipse cx="320" cy="187" rx="97" ry="72" fill="#E4C15E"/><path d="M230 183 Q280 122 368 151 Q420 181 391 220 Q320 264 252 221Z" fill="#EBCF7E"/>
+<path d="M254 173 Q298 142 371 169" fill="none" stroke="#F8E6B1" stroke-width="10" stroke-linecap="round"/>
+<g fill="#D5AA51"><rect x="266" y="189" width="52" height="18" rx="8" transform="rotate(16 266 189)"/><rect x="327" y="202" width="56" height="18" rx="8" transform="rotate(-12 327 202)"/></g>
+<path d="M340 134 Q375 128 382 155 Q378 178 351 176 Q329 160 340 134Z" fill="#fff8e6"/><circle cx="358" cy="151" r="9" fill="#E7C35E"/>
+<circle cx="272" cy="143" r="8" fill="#65884A"/><text x="34" y="44" fill="#927B55" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">D'RAFFI · SEGUNDO</text>
+<text x="34" y="326" fill="#39483D" font-family="Georgia,serif" font-size="20" font-weight="700">AJÍ DE GALLINA</text>
+<path d="M545 38 l8 15 17 3 -12 11 3 17 -16 -8 -15 8 3 -17 -12 -11 17 -3Z" fill="#C5A66C" opacity=".45"/>
+</svg>
